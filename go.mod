@@ -1,12 +1,12 @@
 module github.com/ethersphere/proximity-order-trie
 
-go 1.24.0
+go 1.25.0
 
 require github.com/stretchr/testify v1.8.4
 
 require (
 	github.com/ethersphere/bee/v2 v2.5.0
-	golang.org/x/crypto v0.23.0
+	golang.org/x/crypto v0.52.0
 	golang.org/x/sync v0.14.0
 )
 
@@ -22,7 +22,7 @@ require (
 	github.com/prometheus/client_model v0.6.0 // indirect
 	github.com/prometheus/common v0.47.0 // indirect
 	github.com/prometheus/procfs v0.12.0 // indirect
-	golang.org/x/sys v0.20.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
